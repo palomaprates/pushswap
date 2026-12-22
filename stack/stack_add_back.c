@@ -1,4 +1,4 @@
-#include "../push_swap.h"
+#include "push_swap.h"
 
 int	stack_add_back(t_stack *stack, int value)
 {
