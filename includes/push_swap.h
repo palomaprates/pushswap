@@ -18,6 +18,6 @@ typedef struct s_stack
 
 void	init_stack(t_stack *stack);
 t_node	*new_node(int value);
-int	stack_add_back(t_stack *stack, int value);
-
+int		stack_add_back(t_stack *stack, int value);
+int		stack_add_front(t_stack *stack, int value);
 #endif
