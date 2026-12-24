@@ -1,20 +1,20 @@
-#ifndef PUSHSWAP_H
-# define PUSHSWAP_H
+#ifndef PUSH_SWAP_H
+# define PUSH_SWAP_H
 
-#include <stdlib.h>
+# include <stdlib.h>
 
 typedef struct s_node
 {
-    int             value;
-    int             index;
-    struct s_node   *next;
-}   t_node;
+	int				value;
+	int				index;
+	struct s_node	*next;
+}	t_node;
 
 typedef struct s_stack
 {
-    t_node  *top;
-    int     size;
-}   t_stack;
+	t_node	*top;
+	int		size;
+}	t_stack;
 
 void	init_stack(t_stack *stack);
 t_node	*new_node(int value);
