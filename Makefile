@@ -4,8 +4,6 @@ CC 			= cc
 CFLAGS 		= -Wall -Wextra -Werror -Iincludes
 AR 			= ar rcs
 RM 			= rm -f
-LIBFT_DIR 	= 
-LIBFT		= $(LIBFT_DIR)/libft.a
 
 SRCS 		= $(wildcard stack/*.c)
 
@@ -14,17 +12,16 @@ OBJS 		= $(SRCS:.c=.o)
 all:		$(NAME)
 
 $(NAME): 	$(OBJS)
-			make -C $(LIBFT_DIR)
-			$(CC) $(CFLAGS) -c $(OBJS) $(LIBFT) -o $(NAME)
+			$(CC) $(CFLAGS) -c $(OBJS) -o $(NAME)
 			$(AR) $(NAME) $(OBJS)
 
 clean:
 			$(RM) $(OBJS)
-			make -C $(LIBFT_DIR) clean
+			make -C clean
 
 fclean: 	clean
 			$(RM) $(NAME)
-			make -C $(LIBFT_DIR) fclean
+			make -C fclean
 
 re: 		fclean all
 
