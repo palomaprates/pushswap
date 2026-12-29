@@ -1,4 +1,5 @@
 #include "push_swap.h"
+
 int	stack_add_front(t_stack *stack, int value)
 {
 	t_node	*new;
