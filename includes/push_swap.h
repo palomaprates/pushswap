@@ -32,4 +32,6 @@ int		ft_isdigit(int c);
 int		ft_isspace(char c);
 char	**ft_split(char const *s, char c);
 
+void	stack_push_back(t_stack **stack, t_node *node);
+
 #endif
